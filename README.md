@@ -1,5 +1,5 @@
 ## Hi there 👋
-<img alt="my stats" scr="https://github-readme-stats.vercel.app/api?username=BendonTheCool"/>
+<img alt="my stats" align="left" width="49%" src="https://github-readme-stats.vercel.app/api?username=BendonTheCool"/>
 <img alt="top langs" align="left" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BendonTheCool&layout=compact"/>
 <!--
 **BendonTheCool/BendonTheCool** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
