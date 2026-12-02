@@ -1,4 +1,4 @@
-## Hi there 👋
+Just a student building small projects and learning as I go.
 <img alt="my stats" align="left" width="49%" src="https://github-readme-stats.vercel.app/api?username=BendonTheCool"/>
 <img alt="top langs" align="left" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BendonTheCool&layout=compact"/>
 <!--
